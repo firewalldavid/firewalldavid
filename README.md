@@ -1,16 +1,21 @@
-## Hi there 👋
+# David
 
-<!--
-**firewalldavid/firewalldavid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building useful systems. Shipping clean code. No noise.**
 
-Here are some ideas to get you started:
+I build practical, scalable software and automate the work around it. My focus is backend systems, developer tooling, and reliable products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+
+- Backend and systems engineering
+- Automation and developer experience
+- Reliable, maintainable software
+
+## How I Work
+
+- Systems over shortcuts
+- Clarity over cleverness
+- Working code over promises
+
+---
+
+<sub>Calm under pressure. Sharp on the details.</sub>
